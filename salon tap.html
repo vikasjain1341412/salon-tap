@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salon Tap</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 60px;
+      background: #111;
+      color: white;
+    }
+
+    .navbar h2 {
+      color: #ff4d6d;
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+    }
+
+    .navbar ul li {
+      margin-left: 25px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    .hero span {
+      color: #fff;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      font-size: 18px;
+    }
+
+    .hero button {
+      padding: 12px 30px;
+      border: none;
+      background: white;
+      color: #ff4d6d;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #111;
+      color: white;
+    }
+
+    /* Services */
+    .services {
+      padding: 60px;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 30px;
+    }
+
+    .service-container {
+      display: flex;
+      justify-content: space-around;
+    }
+
+    .service-box {
+      width: 22%;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .service-box:hover {
+      background: #f9f9f9;
+      transform: translateY(-5px);
+    }
+
+    /* Why */
+    .why {
+      background: #f3f3f3;
+      padding: 50px;
+      text-align: center;
+    }
+
+    /* CTA */
+    .cta {
+      background: #ff4d6d;
+      color: white;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .cta button {
+      margin-top: 15px;
+      padding: 12px 25px;
+      border: none;
+      background: white;
+      color: #ff4d6d;
+      font-weight: bold;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>Salon Tap</h2>
+    <ul>
+      <li>Home</li>
+      <li>Services</li>
+      <li>Pricing</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div>
+      <h1>Tap. Book. Glow. 💄</h1>
+      <p>Salon services at your doorstep in just one tap</p>
+      <button>Book Now</button>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <div class="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service-box">
+        <h3>💇‍♀️ Haircut</h3>
+        <p>Professional styling at home</p>
+      </div>
+      <div class="service-box">
+        <h3>🧖‍♀️ Facial</h3>
+        <p>Glow treatment by experts</p>
+      </div>
+      <div class="service-box">
+        <h3>💄 Makeup</h3>
+        <p>Party & bridal makeup</p>
+      </div>
+      <div class="service-box">
+        <h3>💆‍♂️ Massage</h3>
+        <p>Relaxation therapy</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why -->
+  <div class="why">
+    <h2>Why Salon Tap?</h2>
+    <p>✔ Verified Professionals</p>
+    <p>✔ Hygienic & Safe</p>
+    <p>✔ Affordable Pricing</p>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2>Ready to Glow?</h2>
+    <button>Book Appointment</button>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2026 Salon Tap. All rights reserved.</p>
+  </div>
+
+</body>
+</html>
